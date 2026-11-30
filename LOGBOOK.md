@@ -791,8 +791,11 @@ Questionei a utilização de soluções sugeridas sem considerar todas as condi�
 |---|---|---|---|---|
 
 | Python | 1 | 1 | 0 | Linguagem utilizada no desenvolvimento |
+
 | Dataclasses | 3 | 3 | 0 | Estruturação de Cliente, Loja e Pedido |
+
 | Enum | 1 | 1 | 0 | Padronização dos status dos pedidos |
+
 | Listas | 3 | 3 | 0 | Armazenamento dos dados em memória |
 
 **5c. CONTROLE DE QUALIDADE:**
