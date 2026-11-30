@@ -788,6 +788,8 @@ Questionei a utilização de soluções sugeridas sem considerar todas as condi�
 **5b. ANÁLISE DE INSUMOS E CRITÉRIOS DE QUALIDADE:**
 
 | RECURSO | QTDE PLANEJADA | QTDE UTILIZADA | VARIAÇÃO | JUSTIFICATIVA TÉCNICA |
+|---|---|---|---|---|
+
 | Python | 1 | 1 | 0 | Linguagem utilizada no desenvolvimento |
 | Dataclasses | 3 | 3 | 0 | Estruturação de Cliente, Loja e Pedido |
 | Enum | 1 | 1 | 0 | Padronização dos status dos pedidos |
